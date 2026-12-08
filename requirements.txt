@@ -1,5 +1,8 @@
-streamlit>=1.32,<2.0
-tensorflow==2.15.1
-numpy==1.26.4
-pillow>=10.0
-huggingface_hub<1.0
+streamlit
+torch
+torchvision
+timm
+huggingface_hub
+safetensors
+pillow
+numpy
